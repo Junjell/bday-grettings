@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff0f6">
+
+    <title>Happy Birthday, Nics! ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+    <div id="hearts" aria-hidden="true"></div>
+
+    <main>
+
+        <!-- ==================================
+             Opening Screen
+        =================================== -->
+
+        <section class="hero" id="home">
+
+            <p class="tag">✿ Made especially for you ✿</p>
+
+            <h1>
+                Happy Birthday,<br>
+                Nics! ♡
+            </h1>
+
+            <p>
+                A little surprise for the most special
+                person in my life.
+            </p>
+
+            <div
+                class="bouquet"
+                id="bouquet"
+                aria-label="Animated pink tulip bouquet">
+            </div>
+
+            <button id="open">
+                Open Your Surprise 💌
+            </button>
+
+            <p class="small">
+                Made with love, just for you.
+            </p>
+
+        </section>
+
+
+        <!-- ==================================
+             Birthday Surprise Content
+        =================================== -->
+
+        <div id="surprise" hidden>
+
+            <!-- Birthday Letter -->
+
+            <section class="letter">
+
+                <span class="emoji">💌</span>
+
+                <h2>A letter for you</h2>
+
+                <div class="paper">
+
+                    <h3>Happy Birthday, Nics! 💗</h3>
+
+                    <p>
+                        Today is your special day, and I just want you to know how grateful I am to have you in my life. Thank you for being so understanding with me and for making my days a little brighter.  
+                       </p> 
+                        <p> Even though we sometimes face challenges and I make mistakes, I want you to know that I still love you, and I will continue to choose you. I want us to keep growing, understanding each other, and getting through things together.
+                    </p>
+
+                    <p>
+                        I hope your birthday is filled with happiness, laughter, and all the things that make you smile. You deserve so much love, today and every day.
+                    </p>
+
+                    <p>
+                        I love you always nics, and I hope you enjoy
+                        this little surprise I made for
+                        you. 🌷
+                    </p>
+
+                    <p class="signature">
+                        Forever yours, jell ♡
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- Photo Gallery -->
+
+            <section>
+
+                <span class="emoji">📸</span>
+
+                <h2>
+                    Little Moments, Beautiful Memories
+                </h2>
+
+                <p>
+                    Some of my favorite moments are the
+                    ones I get to spend with you.
+                </p>
+
+                <div class="gallery" id="gallery"></div>
+
+                <p class="small">
+                    Tap a picture to see it closer. ♡
+                </p>
+
+            </section>
+
+
+            <!-- Love Notes -->
+
+            <section>
+
+                <span class="emoji">🎀</span>
+
+                <h2>
+                    Little Things I Love About You
+                </h2>
+
+                <p>
+                    Tap each heart to reveal a little
+                    message.
+                </p>
+
+                <div class="notes" id="notes"></div>
+
+            </section>
+
+
+            <!-- Birthday Cake -->
+
+            <section>
+
+                <span class="emoji">🎂</span>
+
+                <h2>
+                    Make a Wish, Birthday Girl!
+                </h2>
+
+                <p>
+                    Close your eyes, make a wish, and
+                    tap the cake to blow out your
+                    candles.
+                </p>
+
+                <button
+                    class="cake"
+                    id="cake"
+                    aria-label="Blow out birthday candles">
+
+                    <span class="candles" id="candles">
+                        🕯️ 🕯️ 🕯️
+                    </span>
+
+                    <span class="cake-body">
+                        🎂
+                    </span>
+
+                </button>
+
+                <p id="wish">
+                    May all your wishes come true, Nics! 💗
+                </p>
+
+            </section>
+
+
+            <!-- Final Message -->
+
+            <section class="last">
+
+                <span class="emoji">🧸</span>
+
+                <h2>One Last Thing...</h2>
+
+                <p>
+                    No matter what happens, I hope you
+                    always remember how special you
+                    are and how much you mean to me.
+                </p>
+
+                <p>
+                    Happy Birthday, Nics! Here's to
+                    more laughter, more memories, and
+                    more birthdays together.
+                </p>
+
+                <h3>I love you! ♡</h3>
+
+                <button id="replay">
+                    See the surprise again ↻
+                </button>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- ==================================
+         Background Music Player
+    =================================== -->
+
+    <div class="player" id="player" hidden>
+
+        <button
+            id="music"
+            aria-label="Play background music">
+            ▶
+        </button>
+
+        <div>
+
+            <strong>
+                Our little birthday song ♡
+            </strong>
+
+            <span id="music-status">
+                Music will start automatically ♫
+            </span>
+
+        </div>
+
+        <span>♫</span>
+
+    </div>
+
+
+    <!-- ==================================
+         Background Audio
+    =================================== -->
+
+    <audio
+        id="audio"
+        autoplay
+        loop
+        preload="auto"
+        playsinline>
+
+        <source
+            src="assets/music.mp3"
+            type="audio/mpeg">
+
+        Your browser does not support audio.
+
+    </audio>
+
+
+    <!-- ==================================
+         Photo Preview Dialog
+    =================================== -->
+
+    <dialog id="photo-dialog">
+
+        <button
+            id="close-photo"
+            aria-label="Close photo">
+            ✕
+        </button>
+
+        <img
+            id="large-photo"
+            alt="">
+
+        <p id="photo-caption"></p>
+
+    </dialog>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
